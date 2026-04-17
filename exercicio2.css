@@ -1,0 +1,12 @@
+h1{
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 150px;
+    text-align: center;
+}
+body{
+    background-color: black;
+    margin: auto;
+    width: 80%;
+}

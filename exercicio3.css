@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin-top: 30px;
+}
+
+h3 {
+    color: white;
+}
+
+p {
+    font-size: 18px;
+    color: rgb(200, 184, 184);
+    margin: 20px;
+}
+
+div {
+    background: gray;
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+ol {
+    padding-left: 20px;
+    text-align: left;
+}
+
+li {
+    margin: 10px 0;
+    font-size: 16px;
+    transition: 0.3s;
+}
